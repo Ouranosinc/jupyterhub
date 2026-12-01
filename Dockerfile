@@ -1,4 +1,4 @@
-FROM jupyterhub/jupyterhub:6.1.1
+FROM jupyterhub/jupyterhub:6.2.0-1
 ARG DEBIAN_FRONTEND=noninteractive
 LABEL org.opencontainers.image.authors="Ouranosinc"
 LABEL org.opencontainers.image.created="2026-11-03T15:20:33Z"
